@@ -13,7 +13,18 @@
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-    <url>
+      <url>
+    <loc>https://www.thehumansarefine.com/articles/tidal-ai-music-ban-2026-11-27.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:25:42-05:00</news:publication_date>
+      <news:title>Tidal Will Start Deleting AI Tracks on December 9. Its Own Policy Says It Still Cannot Reliably Detect What Is AI.</news:title>
+    </news:news>
+  </url>
+<url>
     <loc>https://www.thehumansarefine.com/articles/haiti-armed-robot-dogs-2026-11-27.html</loc>
     <news:news>
       <news:publication>
