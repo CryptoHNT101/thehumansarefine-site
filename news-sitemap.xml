@@ -1,60 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  News sitemap. Google News: "Only include recent URLs for articles that were created in the
-  last two days. Once the articles are older than two days, either remove those URLs from the
-  news sitemap or remove the news:news metadata."
-  (https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap)
-
-  GENERATED - do not hand-edit.
-  Window anchor (UTC): 2026-11-27T22:23:45Z
-  Window: 48 hours. Publication dates are copied verbatim from each
-  article's own JSON-LD datePublished and are never rewritten or re-based.
-  Older reporting stays in sitemap.xml; it is only removed from THIS file.
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-      <url>
-    <loc>https://www.thehumansarefine.com/articles/tidal-ai-music-ban-2026-11-27.html</loc>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/riemann-proof-machine-checked-not-peer-review.html</loc>
     <news:news>
       <news:publication>
         <news:name>THE HUMANS ARE FINE</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T18:25:42-05:00</news:publication_date>
-      <news:title>Tidal Will Start Deleting AI Tracks on December 9. Its Own Policy Says It Still Cannot Reliably Detect What Is AI.</news:title>
+      <news:publication_date>2026-12-01T20:50:53+00:00</news:publication_date>
+      <news:title>Riemann Proof Passed Machine Check, Not Peer Review</news:title>
     </news:news>
   </url>
-<url>
-    <loc>https://www.thehumansarefine.com/articles/haiti-armed-robot-dogs-2026-11-27.html</loc>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/anthropic-cryptography-panic-outran-the-paper.html</loc>
     <news:news>
       <news:publication>
         <news:name>THE HUMANS ARE FINE</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T16:51:18-05:00</news:publication_date>
-      <news:title>El Salvador Unveiled a Robot Dog as a Drug Detector. Two Months Later the Same Class of Machine Appeared in Haiti With Weapons, and No One Will Say Who Controls Them</news:title>
-    </news:news>
-  </url>
-<url>
-    <loc>https://www.thehumansarefine.com/articles/google-workspace-mcp-enforcement-2026-11-27.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE HUMANS ARE FINE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:43:29-05:00</news:publication_date>
-      <news:title>Google Will Let AI Agents Into Workspace on One Condition: From 1 February, Go Through Its Door.</news:title>
-    </news:news>
-  </url>
-<url>
-    <loc>https://www.thehumansarefine.com/articles/anthropic-rust-migration-weakened-tests-2026-11-27.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE HUMANS ARE FINE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:43:29-05:00</news:publication_date>
-      <news:title>Anthropic Rewrote Its API in Rust: About 70% Less CPU per Request, and Its Own Audit Found More Than 100 Weakened Assertions.</news:title>
+      <news:publication_date>2026-12-01T20:50:53+00:00</news:publication_date>
+      <news:title>The Cryptography Panic Outran the Paper Itself</news:title>
     </news:news>
   </url>
 </urlset>
