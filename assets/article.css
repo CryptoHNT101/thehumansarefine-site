@@ -300,3 +300,82 @@
   border-left:3px solid var(--amber, #d99a2b);
   padding-left:.7rem;
 }
+/* Byline / published-date separator
+   The <time> element followed the author string with only whitespace
+   between them, so TIDAL read
+     "...not human authorship Published 28 November 2026".
+   Six other bylines carried a "&middot;" there instead, so the separator
+   was a property of the markup rather than of the design, and the site
+   disagreed with itself. The separator is now drawn here, once, and the
+   redundant middots were removed, so every article reads
+     "author | Published 28 November 2026". */
+.article .byline time{
+  display:inline-block;
+  margin-left:.65em;
+  padding-left:.65em;
+  border-left:1px solid var(--line);
+}
+@media(max-width:520px){
+  .article .byline time{margin-left:.5em;padding-left:.5em}
+}
+
+/* ---------- lead image (lead-image pilot, 30 November 2026) ----------
+   One article-specific image under the byline, above the standfirst. */
+.article .lead-image{
+  margin:26px 0 6px;
+  padding:0;
+}
+.article .lead-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  border:1px solid var(--line);
+  background:var(--panel2);
+}
+.article .lead-image figcaption{
+  margin:9px 0 0;
+  color:var(--muted);
+  font:11.5px/1.55 var(--mono);
+  letter-spacing:.02em;
+}
+
+/* ---------- satirical synopsis ----------
+   Deliberately unlike the standfirst: the standfirst is mute grey serif
+   prose with no container. This block is boxed, amber-edged and carries a
+   mono label saying what it is, so a reader cannot mistake the satire for
+   the reporting around it. */
+.article .satire-synopsis{
+  margin:0 0 22px;
+  padding:16px 18px 14px;
+  border:1px solid var(--line);
+  border-left:3px solid var(--amber);
+  background:var(--panel2);
+}
+.article .satire-synopsis-label{
+  margin:0 0 8px;
+  color:var(--amber);
+  font:400 10.5px/1.4 var(--mono);
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.article .satire-synopsis-body{
+  margin:0 0 9px;
+  color:#e2e2da;
+  font:italic 18px/1.5 var(--serif);
+}
+.article .satire-synopsis-source{
+  margin:0;
+  color:var(--muted);
+  font:11px/1.5 var(--mono);
+}
+
+@media(max-width:800px){
+  .article .lead-image{margin-top:20px}
+  .article .satire-synopsis{padding:14px 15px 12px;margin-bottom:18px}
+  .article .satire-synopsis-body{font-size:17px}
+}
+@media(max-width:420px){
+  .article .lead-image figcaption{font-size:11px}
+  .article .satire-synopsis-body{font-size:16.5px;line-height:1.48}
+  .article .satire-synopsis-label{letter-spacing:.14em}
+}
