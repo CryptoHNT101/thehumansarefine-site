@@ -119,3 +119,5 @@ section[id]{scroll-margin-top:14px}
 @media(max-width:420px){
   .social-follow a,.social-follow .social-soon{flex:1 1 100%;justify-content:flex-start}
 }
+.story-card-media{margin:0 0 14px;border:1px solid var(--line);background:var(--panel2);aspect-ratio:16/9;overflow:hidden}
+.story-card-media img{display:block;width:100%;height:100%;object-fit:cover}
