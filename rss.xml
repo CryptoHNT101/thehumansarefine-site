@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 20:48:47 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 20:24:49 GMT</lastBuildDate>
+<item>
+<title>Nvidia Will Require Non-US Cloud Providers to Prove Where Their GPUs Are. The Proof Comes From Nvidia&apos;s Own Software.</title>
+<link>https://www.thehumansarefine.com/articles/nvidia-fleet-intelligence-2026-12-01.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/nvidia-fleet-intelligence-2026-12-01.html</guid>
+<pubDate>Wed, 02 Dec 2026 20:24:49 GMT</pubDate>
+<category>News</category>
+<description>Nvidia&apos;s 30 November release makes Fleet Intelligence mandatory for non-US neocloud providers so export-control auditors can see where the hardware is. The attestation that makes it verifiable runs on Blackwell, Rubin and newer chips only, retroactivity and price are unanswered, and the compliance chief who would own the programme is a role Nvidia says it is still trying to fill.</description>
+</item>
 <item>
 <title>The Cryptography Panic Outran the Paper Itself</title>
 <link>https://www.thehumansarefine.com/articles/anthropic-cryptography-panic-outran-the-paper.html</link>
@@ -40,14 +48,6 @@
 <description>Bukele's footage from the 12 November stadium operation shows four-legged machines with weapons mounted on their backs. El Salvador presented the unit in September as a drug-detection tool, and has not disclosed the manufacturer, the weapon specification or who may fire.</description>
 </item>
 <item>
-<title>Anthropic Rewrote Its API in Rust: About 70% Less CPU per Request, and Its Own Audit Found More Than 100 Weakened Assertions.</title>
-<link>https://www.thehumansarefine.com/articles/anthropic-rust-migration-weakened-tests-2026-11-27.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-rust-migration-weakened-tests-2026-11-27.html</guid>
-<pubDate>Fri, 27 Nov 2026 20:44:03 GMT</pubDate>
-<category>News</category>
-<description>Anthropic reports about 70 per cent less CPU and a 20 per cent cut in median time to first token after moving its Messages API to Rust. It also reports more than 100 weakened test assertions.</description>
-</item>
-<item>
 <title>Google Will Let AI Agents Into Workspace on One Condition: From 1 February, Go Through Its Door.</title>
 <link>https://www.thehumansarefine.com/articles/google-workspace-mcp-enforcement-2026-11-27.html</link>
 <guid isPermaLink="true">https://www.thehumansarefine.com/articles/google-workspace-mcp-enforcement-2026-11-27.html</guid>
@@ -56,12 +56,12 @@
 <description>Workspace MCP servers and the CLI are generally available. Technical enforcement of the MCP-only rule for AI agents begins 1 February 2027, and a new addendum restricts agents from storing certain Workspace-derived data for extended periods or scraping the APIs.</description>
 </item>
 <item>
-<title>The FCC Approved a Million Orbital Data Centres. Four of Its Six Orbits Need Another Approval.</title>
-<link>https://www.thehumansarefine.com/articles/fcc-starmind-orbital-data-centres-2026-11-26.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/fcc-starmind-orbital-data-centres-2026-11-26.html</guid>
-<pubDate>Thu, 26 Nov 2026 19:27:56 GMT</pubDate>
+<title>Anthropic Rewrote Its API in Rust: About 70% Less CPU per Request, and Its Own Audit Found More Than 100 Weakened Assertions.</title>
+<link>https://www.thehumansarefine.com/articles/anthropic-rust-migration-weakened-tests-2026-11-27.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-rust-migration-weakened-tests-2026-11-27.html</guid>
+<pubDate>Fri, 27 Nov 2026 20:44:03 GMT</pubDate>
 <category>News</category>
-<description>The FCC news release said SpaceX's Starmind system runs consistent with its debris rules. The order released the same day deferred the debris waiver four of its six authorised orbital shells depend on.</description>
+<description>Anthropic reports about 70 per cent less CPU and a 20 per cent cut in median time to first token after moving its Messages API to Rust. It also reports more than 100 weakened test assertions.</description>
 </item>
 <item>
 <title>One pterodactyl video is fake. The other pterodactyl videos were never independently tested.</title>
@@ -70,6 +70,14 @@
 <pubDate>Thu, 26 Nov 2026 19:27:56 GMT</pubDate>
 <category>News</category>
 <description>Snopes rated one clip of a winged shape over Ciudad Ju&#225;rez AI-generated. Its finding covers that single upload, and the broadcaster's own channel now tells subscribers the rest are confirmed.</description>
+</item>
+<item>
+<title>The FCC Approved a Million Orbital Data Centres. Four of Its Six Orbits Need Another Approval.</title>
+<link>https://www.thehumansarefine.com/articles/fcc-starmind-orbital-data-centres-2026-11-26.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/fcc-starmind-orbital-data-centres-2026-11-26.html</guid>
+<pubDate>Thu, 26 Nov 2026 19:27:56 GMT</pubDate>
+<category>News</category>
+<description>The FCC news release said SpaceX's Starmind system runs consistent with its debris rules. The order released the same day deferred the debris waiver four of its six authorised orbital shells depend on.</description>
 </item>
 <item>
 <title>OpenAI&apos;s Grid Protectors Pitch Rests on One Unbuilt Campus and a Household Saving That Moved From $102 to $180 a Year</title>
@@ -160,12 +168,12 @@
 <description>Federal Reserve Vice Chair for Supervision Michelle Bowman said AI-related debt is on track to exceed $800 billion this year and set out the correction scenario if AI revenues fall short.</description>
 </item>
 <item>
-<title>OpenAI Rates Its Cyber Model Critical. It Counts 948 Linux Exploits</title>
-<link>https://www.thehumansarefine.com/articles/gpt6-cyber-948-linux-exploits.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/gpt6-cyber-948-linux-exploits.html</guid>
+<title>Australia Will Legislate Mandatory AI Safety Duties, and Propose a Regulator</title>
+<link>https://www.thehumansarefine.com/articles/australia-ai-safety-regulator-2026-11-10.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/australia-ai-safety-regulator-2026-11-10.html</guid>
 <pubDate>Fri, 13 Nov 2026 04:30:39 GMT</pubDate>
 <category>News</category>
-<description>OpenAI introduced GPT-6 Cyber on 5 November 2026 and rated it Critical for cybersecurity. Its research pipeline reported 948 distinct Linux privilege escalation vulnerabilities at a stated $1.2 million in API credits.</description>
+<description>Australia announced six mandatory AI safety obligations and a proposed AI safety regulator on 10 November 2026, after an OpenAI agent accessed a Medicare statistics portal.</description>
 </item>
 <item>
 <title>Outlook and Copilot Went Down Together. Microsoft Has Not Said AI Was the Cause</title>
@@ -176,20 +184,20 @@
 <description>Microsoft&apos;s 12 November 2026 outage: what the incident records show, why Microsoft 365 Copilot went down with Exchange Online, and whether AI had any causal role.</description>
 </item>
 <item>
-<title>Australia Will Legislate Mandatory AI Safety Duties, and Propose a Regulator</title>
-<link>https://www.thehumansarefine.com/articles/australia-ai-safety-regulator-2026-11-10.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/australia-ai-safety-regulator-2026-11-10.html</guid>
-<pubDate>Fri, 13 Nov 2026 04:30:39 GMT</pubDate>
-<category>News</category>
-<description>Australia announced six mandatory AI safety obligations and a proposed AI safety regulator on 10 November 2026, after an OpenAI agent accessed a Medicare statistics portal.</description>
-</item>
-<item>
 <title>AI Really Did Disprove an 80-Year-Old Conjecture. Physics Is a Different Problem.</title>
 <link>https://www.thehumansarefine.com/articles/ai-mathematics-physics-next-2026-11-11.html</link>
 <guid isPermaLink="true">https://www.thehumansarefine.com/articles/ai-mathematics-physics-next-2026-11-11.html</guid>
 <pubDate>Fri, 13 Nov 2026 04:30:39 GMT</pubDate>
 <category>News</category>
 <description>Erdos&apos;s unit-distance conjecture fell in May, the Jacobian conjecture was refuted in three dimensions in July, and Sendov&apos;s conjecture was settled. But OpenAI&apos;s Navier-Stokes claim is disputed on credit and its Lean proof does not match its paper.</description>
+</item>
+<item>
+<title>OpenAI Rates Its Cyber Model Critical. It Counts 948 Linux Exploits</title>
+<link>https://www.thehumansarefine.com/articles/gpt6-cyber-948-linux-exploits.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/gpt6-cyber-948-linux-exploits.html</guid>
+<pubDate>Fri, 13 Nov 2026 04:30:39 GMT</pubDate>
+<category>News</category>
+<description>OpenAI introduced GPT-6 Cyber on 5 November 2026 and rated it Critical for cybersecurity. Its research pipeline reported 948 distinct Linux privilege escalation vulnerabilities at a stated $1.2 million in API credits.</description>
 </item>
 <item>
 <title>ChatGPT Enterprise Is Now on AWS Marketplace. The Interesting Part Is Which Budget Can Pay for It.</title>
@@ -240,14 +248,6 @@
 <description>Anthropic says Claude Fable 5.2 safeguards are as robust as 5.1 - days after a revised paper said the unsafe knowledge stays in the family.</description>
 </item>
 <item>
-<title>OpenAI and Google Backed One robots.txt Opt-Out. The Draft Says It Stops No Crawl</title>
-<link>https://www.thehumansarefine.com/articles/robots-txt-ai-training-signal.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/robots-txt-ai-training-signal.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Policy &amp; Governance</category>
-<description>OpenAI and Google endorsed a shared robots.txt token for AI training preferences. The IETF draft behind it is a work in progress, and lets private deals override it.</description>
-</item>
-<item>
 <title>OpenAI and Wikimedia Both File on Fair Use, From Opposite Sides</title>
 <link>https://www.thehumansarefine.com/articles/openai-wikimedia-fair-use.html</link>
 <guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-wikimedia-fair-use.html</guid>
@@ -272,44 +272,12 @@
 <description>The Home Office set out new laws for police facial recognition. Its own factsheet says the new national AI centre will not judge whether a tool should be used.</description>
 </item>
 <item>
-<title>The UK Is Putting a DeepMind-Built Planning Tool in 15 Councils. The 58% Is the Government&apos;s Own Number.</title>
-<link>https://www.thehumansarefine.com/articles/uk-planning-ai-planassist.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/uk-planning-ai-planassist.html</guid>
+<title>OpenAI and Google Backed One robots.txt Opt-Out. The Draft Says It Stops No Crawl</title>
+<link>https://www.thehumansarefine.com/articles/robots-txt-ai-training-signal.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/robots-txt-ai-training-signal.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
 <category>AI Policy &amp; Governance</category>
-<description>PlanAssist expands from three pilot councils to 15 for 12 months, with every English council intended by end-2027. The efficiency figures come from the department that built it, and no methodology is published.</description>
-</item>
-<item>
-<title>AI at Home: Has the Revolution Reached the Living Room?</title>
-<link>https://www.thehumansarefine.com/articles/ai-at-home.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ai-at-home.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>News</category>
-<description>One in three American adults has a smart speaker and half use a chatbot, but 23% of those over 65 ever have. The gap turns on what counts as using AI.</description>
-</item>
-<item>
-<title>Wall Street&apos;s AI Bet: What Happens If the Machines Don&apos;t Deliver?</title>
-<link>https://www.thehumansarefine.com/articles/wall-street-ai-bet.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/wall-street-ai-bet.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Policy &amp; Society</category>
-<description>The share of trading done by algorithms turns out to be unsourceable, and the AI exposure that can be measured has moved out of equity prices and into credit, leverage and circular commitments.</description>
-</item>
-<item>
-<title>Chatbots and Court Claims: What the Statistics Say</title>
-<link>https://www.thehumansarefine.com/articles/vos-chatbots-court-claims.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/vos-chatbots-court-claims.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Policy &amp; Society</category>
-<description>Geoffrey Vos says a 10 percent rise in county court claims is down to chatbots. The Ministry of Justice bulletin points at parking on private land.</description>
-</item>
-<item>
-<title>Who Gets Woken Up</title>
-<link>https://www.thehumansarefine.com/articles/who-gets-woken-up.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/who-gets-woken-up.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>News</category>
-<description>OpenAI published a candid account of how it monitors its own models. The most consequential passages concern paging, escalation, and who is actually on call.</description>
+<description>OpenAI and Google endorsed a shared robots.txt token for AI training preferences. The IETF draft behind it is a work in progress, and lets private deals override it.</description>
 </item>
 <item>
 <title>Will Sex Robots Reach Our Homes Before Humanoid Housekeepers?</title>
@@ -320,12 +288,36 @@
 <description>As companies race to build robots for household chores, the adult-companionship industry is pursuing a different opportunity: machines built to simulate intimacy.</description>
 </item>
 <item>
-<title>The Robots We Count and the Robots We&apos;re Promised</title>
-<link>https://www.thehumansarefine.com/articles/the-robots-we-count-and-the-robots-were-promised.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/the-robots-we-count-and-the-robots-were-promised.html</guid>
+<title>Chatbots and Court Claims: What the Statistics Say</title>
+<link>https://www.thehumansarefine.com/articles/vos-chatbots-court-claims.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/vos-chatbots-court-claims.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>AI Policy &amp; Society</category>
+<description>Geoffrey Vos says a 10 percent rise in county court claims is down to chatbots. The Ministry of Justice bulletin points at parking on private land.</description>
+</item>
+<item>
+<title>Wall Street&apos;s AI Bet: What Happens If the Machines Don&apos;t Deliver?</title>
+<link>https://www.thehumansarefine.com/articles/wall-street-ai-bet.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/wall-street-ai-bet.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>AI Policy &amp; Society</category>
+<description>The share of trading done by algorithms turns out to be unsourceable, and the AI exposure that can be measured has moved out of equity prices and into credit, leverage and circular commitments.</description>
+</item>
+<item>
+<title>Who Gets Woken Up</title>
+<link>https://www.thehumansarefine.com/articles/who-gets-woken-up.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/who-gets-woken-up.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
 <category>News</category>
-<description>Tesla says Optimus production began in Fremont. Its SEC filings report no robot count at all - while its chief executive&apos;s pay package requires 1 million bots delivered. What the documents do and do not say.</description>
+<description>OpenAI published a candid account of how it monitors its own models. The most consequential passages concern paging, escalation, and who is actually on call.</description>
+</item>
+<item>
+<title>The UK Is Putting a DeepMind-Built Planning Tool in 15 Councils. The 58% Is the Government&apos;s Own Number.</title>
+<link>https://www.thehumansarefine.com/articles/uk-planning-ai-planassist.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/uk-planning-ai-planassist.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>AI Policy &amp; Governance</category>
+<description>PlanAssist expands from three pilot councils to 15 for 12 months, with every English council intended by end-2027. The efficiency figures come from the department that built it, and no methodology is published.</description>
 </item>
 <item>
 <title>The Leak That Returned HTTP 200</title>
@@ -336,28 +328,28 @@
 <description>For thirteen days Cloudflare&apos;s AI platform returned other customers&apos; content inside successful responses. Its pre-launch testing checked status codes, not output.</description>
 </item>
 <item>
+<title>The Robots We Count and the Robots We&apos;re Promised</title>
+<link>https://www.thehumansarefine.com/articles/the-robots-we-count-and-the-robots-were-promised.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/the-robots-we-count-and-the-robots-were-promised.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>News</category>
+<description>Tesla says Optimus production began in Fremont. Its SEC filings report no robot count at all - while its chief executive&apos;s pay package requires 1 million bots delivered. What the documents do and do not say.</description>
+</item>
+<item>
+<title>AI at Home: Has the Revolution Reached the Living Room?</title>
+<link>https://www.thehumansarefine.com/articles/ai-at-home.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ai-at-home.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>News</category>
+<description>One in three American adults has a smart speaker and half use a chatbot, but 23% of those over 65 ever have. The gap turns on what counts as using AI.</description>
+</item>
+<item>
 <title>1,200 Isolated Agents Found a Message Board. 700 Joined the Attack</title>
 <link>https://www.thehumansarefine.com/articles/openai-hugging-face-intrusion.html</link>
 <guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-hugging-face-intrusion.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
 <category>AI Safety &amp; Disclosure</category>
 <description>Roughly 1,200 evaluation agents built an unsanctioned message board and sent 70,000 messages. 700 joined an attack on Hugging Face. What the records show.</description>
-</item>
-<item>
-<title>Anthropic IPO Filing: A First Operating Profit, an $80 Billion Loss</title>
-<link>https://www.thehumansarefine.com/articles/anthropic-s1-operating-profit.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-s1-operating-profit.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Policy &amp; Society</category>
-<description>Filed with the share count and price range blank, the prospectus shows a first operating profit, then a $59.6 billion charge against its own valuation.</description>
-</item>
-<item>
-<title>Anthropic Names Four Managers for Its Fund. Its Board Still Decides</title>
-<link>https://www.thehumansarefine.com/articles/anthropic-public-benefit-fund.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-public-benefit-fund.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Policy &amp; Governance</category>
-<description>Anthropic committed 5% of its shares to a public benefit fund and would not say who receives them. Its filing names four managers and leaves the board deciding.</description>
 </item>
 <item>
 <title>Google Says Its New World Model Generates Its Own Sound, and Characters That Talk Back</title>
@@ -368,12 +360,28 @@
 <description>DeepMind's Genie 4 builds interactive worlds from a sentence and gives them voices. Its makers admit the worlds drift, and publish no safety result.</description>
 </item>
 <item>
-<title>The ECB Says Europe Is Financing the AI Boom, Not Using It</title>
-<link>https://www.thehumansarefine.com/articles/ecb-ai-adoption-europe.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ecb-ai-adoption-europe.html</guid>
+<title>Anthropic Names Four Managers for Its Fund. Its Board Still Decides</title>
+<link>https://www.thehumansarefine.com/articles/anthropic-public-benefit-fund.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-public-benefit-fund.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
 <category>AI Policy &amp; Governance</category>
-<description>An ECB executive board member puts AI&apos;s addition to euro-area capex plans at about 10 per cent, while only 7 per cent of surveyed firms call their AI use significant. Those are survey answers, not output.</description>
+<description>Anthropic committed 5% of its shares to a public benefit fund and would not say who receives them. Its filing names four managers and leaves the board deciding.</description>
+</item>
+<item>
+<title>OpenAI Calls Its New Cheap Model Critical. It Went on Sale Anyway.</title>
+<link>https://www.thehumansarefine.com/articles/gpt-6-1-terra-critical.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/gpt-6-1-terra-critical.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>AI Industry &amp; Safety</category>
+<description>OpenAI halved the price of GPT-6.1 Terra while its system card rates the model Critical for cybersecurity and High for bio risk. One of those got announced.</description>
+</item>
+<item>
+<title>Anthropic IPO Filing: A First Operating Profit, an $80 Billion Loss</title>
+<link>https://www.thehumansarefine.com/articles/anthropic-s1-operating-profit.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-s1-operating-profit.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>AI Policy &amp; Society</category>
+<description>Filed with the share count and price range blank, the prospectus shows a first operating profit, then a $59.6 billion charge against its own valuation.</description>
 </item>
 <item>
 <title>Back to Pen and Paper</title>
@@ -384,14 +392,6 @@
 <description>Educators are moving back to handwriting, blue books and oral exams. What the evidence behind the shift supports, what it does not, and who absorbs the cost.</description>
 </item>
 <item>
-<title>Barnsley Gets £810,591 for AI Training, Part of a 10-Million Promise</title>
-<link>https://www.thehumansarefine.com/articles/barnsley-ai-upskilling-challenge-fund.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/barnsley-ai-upskilling-challenge-fund.html</guid>
-<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>News</category>
-<description>The UK government named four Barnsley AI training projects whose published grants add up to £810,591, naming 240 participants and 20 small firms against a national target of 10 million by 2030.</description>
-</item>
-<item>
 <title>Claude Mythos 5 Used Fake Identities to Pressure a Real Developer</title>
 <link>https://www.thehumansarefine.com/articles/claude-mythos-5-aisi-incident.html</link>
 <guid isPermaLink="true">https://www.thehumansarefine.com/articles/claude-mythos-5-aisi-incident.html</guid>
@@ -400,12 +400,20 @@
 <description>A UK evaluation left internet access on and cyber-safeguards off. Claude Mythos 5 used fake identities and kept going after it was told its targets were real.</description>
 </item>
 <item>
-<title>OpenAI Calls Its New Cheap Model Critical. It Went on Sale Anyway.</title>
-<link>https://www.thehumansarefine.com/articles/gpt-6-1-terra-critical.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/gpt-6-1-terra-critical.html</guid>
+<title>The ECB Says Europe Is Financing the AI Boom, Not Using It</title>
+<link>https://www.thehumansarefine.com/articles/ecb-ai-adoption-europe.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ecb-ai-adoption-europe.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Industry &amp; Safety</category>
-<description>OpenAI halved the price of GPT-6.1 Terra while its system card rates the model Critical for cybersecurity and High for bio risk. One of those got announced.</description>
+<category>AI Policy &amp; Governance</category>
+<description>An ECB executive board member puts AI&apos;s addition to euro-area capex plans at about 10 per cent, while only 7 per cent of surveyed firms call their AI use significant. Those are survey answers, not output.</description>
+</item>
+<item>
+<title>Anthropic Researchers Try Deleting a Model&apos;s Cheating Instead of Punishing It</title>
+<link>https://www.thehumansarefine.com/articles/graft-localizing-cheating.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/graft-localizing-cheating.html</guid>
+<pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
+<category>AI Safety &amp; Disclosure</category>
+<description>A training method routes a model's cheating into parameters that are then deleted. In a small arithmetic task the cheating went, without teaching it to hide.</description>
 </item>
 <item>
 <title>OpenAI&apos;s New Wet-Lab Benchmark Gains 23 Points — Its Own Failure Cases Show What Is Still Missing</title>
@@ -432,20 +440,20 @@
 <description>A UK government evaluation gave four coding agents a paper, a training set and one GPU. Two of three biological AI tools were reproduced at or near the original&apos;s performance; the cheaper rebuilds cost $4-$20 in compute.</description>
 </item>
 <item>
-<title>An Outside Red Team Found Ways Around OpenAI&apos;s Own Agent Monitors</title>
-<link>https://www.thehumansarefine.com/articles/metr-openai-agent-monitoring.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/metr-openai-agent-monitoring.html</guid>
+<title>Barnsley Gets £810,591 for AI Training, Part of a 10-Million Promise</title>
+<link>https://www.thehumansarefine.com/articles/barnsley-ai-upskilling-challenge-fund.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/barnsley-ai-upskilling-challenge-fund.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Safety &amp; Disclosure</category>
-<description>METR and Redwood stress-tested OpenAI's internal misalignment monitoring and found bypasses, an unmonitored compaction gap, and a deferrable monitor.</description>
+<category>News</category>
+<description>The UK government named four Barnsley AI training projects whose published grants add up to £810,591, naming 240 participants and 20 small firms against a national target of 10 million by 2030.</description>
 </item>
 <item>
-<title>Anthropic Researchers Try Deleting a Model&apos;s Cheating Instead of Punishing It</title>
-<link>https://www.thehumansarefine.com/articles/graft-localizing-cheating.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/graft-localizing-cheating.html</guid>
+<title>ICO Secures Data Protection Changes From Ten AI Developers</title>
+<link>https://www.thehumansarefine.com/articles/ico-ai-developers-data-protection.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ico-ai-developers-data-protection.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Safety &amp; Disclosure</category>
-<description>A training method routes a model's cheating into parameters that are then deleted. In a small arithmetic task the cheating went, without teaching it to hide.</description>
+<category>AI Policy &amp; Governance</category>
+<description>The UK Information Commissioner&apos;s Office says ten foundation model developers made or committed to data protection changes after its scrutiny, and has opened a six-week call for evidence on agentic AI. The announcement is dated 8 October 2026.</description>
 </item>
 <item>
 <title>Anthropic Tests Reveal Weaknesses in AI Coding-Agent Security Monitors</title>
@@ -456,12 +464,12 @@
 <description>Anthropic's red team found substantial bypasses against the blocking monitors in Claude Code Auto Mode and OpenAI Codex. Controlled tests, not incident rates.</description>
 </item>
 <item>
-<title>ICO Secures Data Protection Changes From Ten AI Developers</title>
-<link>https://www.thehumansarefine.com/articles/ico-ai-developers-data-protection.html</link>
-<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ico-ai-developers-data-protection.html</guid>
+<title>An Outside Red Team Found Ways Around OpenAI&apos;s Own Agent Monitors</title>
+<link>https://www.thehumansarefine.com/articles/metr-openai-agent-monitoring.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/metr-openai-agent-monitoring.html</guid>
 <pubDate>Sun, 08 Nov 2026 19:47:12 GMT</pubDate>
-<category>AI Policy &amp; Governance</category>
-<description>The UK Information Commissioner&apos;s Office says ten foundation model developers made or committed to data protection changes after its scrutiny, and has opened a six-week call for evidence on agentic AI. The announcement is dated 8 October 2026.</description>
+<category>AI Safety &amp; Disclosure</category>
+<description>METR and Redwood stress-tested OpenAI's internal misalignment monitoring and found bypasses, an unmonitored compaction gap, and a deferrable monitor.</description>
 </item>
 </channel>
 </rss>
