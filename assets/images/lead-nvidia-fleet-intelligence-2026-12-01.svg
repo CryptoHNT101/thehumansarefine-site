@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Illustration: six identical server racks standing on a faint map plane, each joined by a thin line to one distant point; one rack is outlined and its line runs off the edge of the frame.">
+  <rect width="1600" height="900" fill="#F6F1E7"/>
+  <g stroke="#1B1B1B" fill="none" opacity="0.18" stroke-width="1.2">
+    <ellipse cx="800" cy="760" rx="720" ry="180"/>
+    <ellipse cx="800" cy="760" rx="520" ry="128"/>
+    <ellipse cx="800" cy="760" rx="320" ry="78"/>
+    <rect x="80" y="60" width="1440" height="780"/>
+    <line x1="800" y1="60" x2="800" y2="840"/>
+    <line x1="80" y1="450" x2="1520" y2="450"/>
+  </g>
+  <g stroke="#1B1B1B" stroke-width="1.6" fill="none" opacity="0.9">
+    <line x1="1240" y1="150" x2="1400" y2="120"/>
+    <line x1="1240" y1="150" x2="1340" y2="120"/>
+  </g>
+  <g fill="#1B1B1B">
+    <circle cx="1240" cy="150" r="9"/>
+    <circle cx="1240" cy="150" r="22" fill="none" stroke="#1B1B1B" stroke-width="1.6" opacity="0.4"/>
+  </g>
+  <g stroke="#1B1B1B" stroke-width="1" opacity="0.45">
+    <line x1="470" y1="620" x2="1240" y2="150"/>
+    <line x1="700" y1="700" x2="1240" y2="150"/>
+    <line x1="930" y1="620" x2="1240" y2="150"/>
+    <line x1="1160" y1="700" x2="1240" y2="150"/>
+  </g>
+  <g stroke="#1B1B1B" stroke-width="1.8" fill="#F6F1E7">
+    <rect x="420" y="500" width="100" height="170" rx="6"/>
+    <rect x="650" y="560" width="100" height="170" rx="6"/>
+    <rect x="880" y="500" width="100" height="170" rx="6"/>
+    <rect x="1110" y="560" width="100" height="170" rx="6"/>
+    <rect x="900" y="230" width="72" height="120" rx="5"/>
+  </g>
+  <g stroke="#1B1B1B" stroke-width="1" opacity="0.5">
+    <line x1="432" y1="528" x2="508" y2="528"/>
+    <line x1="432" y1="546" x2="508" y2="546"/>
+    <line x1="432" y1="564" x2="508" y2="564"/>
+    <line x1="662" y1="588" x2="738" y2="588"/>
+    <line x1="662" y1="606" x2="738" y2="606"/>
+    <line x1="662" y1="624" x2="738" y2="624"/>
+    <line x1="892" y1="528" x2="968" y2="528"/>
+    <line x1="892" y1="546" x2="968" y2="546"/>
+    <line x1="892" y1="564" x2="968" y2="564"/>
+    <line x1="1122" y1="588" x2="1198" y2="588"/>
+    <line x1="1122" y1="606" x2="1198" y2="606"/>
+    <line x1="1122" y1="624" x2="1198" y2="624"/>
+    <line x1="910" y1="252" x2="962" y2="252"/>
+    <line x1="910" y1="268" x2="962" y2="268"/>
+    <line x1="910" y1="284" x2="962" y2="284"/>
+  </g>
+  <g stroke="#2E7D5B" fill="none">
+    <rect x="330" y="660" width="110" height="180" rx="6" stroke-width="3"/>
+    <line x1="330" y1="660" x2="110" y2="330" stroke-width="2"/>
+    <line x1="110" y1="330" x2="-120" y2="-60" stroke-width="2" stroke-dasharray="14 10"/>
+  </g>
+  <g stroke="#2E7D5B" stroke-width="1" opacity="0.55">
+    <line x1="342" y1="690" x2="428" y2="690"/>
+    <line x1="342" y1="708" x2="428" y2="708"/>
+    <line x1="342" y1="726" x2="428" y2="726"/>
+  </g>
+  <g fill="#2E7D5B">
+    <circle cx="110" cy="330" r="5" opacity="0.85"/>
+    <circle cx="110" cy="330" r="14" fill="none" stroke="#2E7D5B" stroke-width="1.6" opacity="0.4"/>
+  </g>
+  <g fill="#1B1B1B" opacity="0.7">
+    <circle cx="640" cy="470" r="3"/>
+    <circle cx="1010" cy="470" r="3"/>
+    <circle cx="1180" cy="520" r="2.4"/>
+    <circle cx="560" cy="560" r="2.4"/>
+  </g>
+</svg>
