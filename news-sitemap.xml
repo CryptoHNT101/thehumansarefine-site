@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/google-gemini-schools-lawsuit-2026-12-01.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:00:00-05:00</news:publication_date>
+      <news:title>Google Told Schools to Take Its AI or Lose Search. Parents in Eight States Have Now Sued.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/nvidia-fleet-intelligence-2026-12-01.html</loc>
     <news:news>
       <news:publication>
