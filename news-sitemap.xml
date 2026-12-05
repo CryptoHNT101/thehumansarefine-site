@@ -2,47 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thehumansarefine.com/articles/google-gemini-schools-lawsuit-2026-12-01.html</loc>
+    <loc>https://www.thehumansarefine.com/articles/transhumanism-next-version-humanity-2026-11-10.html</loc>
     <news:news>
       <news:publication>
         <news:name>THE HUMANS ARE FINE</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02T12:00:00-05:00</news:publication_date>
-      <news:title>Google Told Schools to Take Its AI or Lose Search. Parents in Eight States Have Now Sued.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thehumansarefine.com/articles/nvidia-fleet-intelligence-2026-12-01.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE HUMANS ARE FINE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T12:00:00-05:00</news:publication_date>
-      <news:title>Nvidia Will Require Non-US Cloud Providers to Prove Where Their GPUs Are. The Proof Comes From Nvidia&apos;s Own Software.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thehumansarefine.com/articles/riemann-proof-machine-checked-not-peer-review.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE HUMANS ARE FINE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T20:50:53+00:00</news:publication_date>
-      <news:title>Riemann Proof Passed Machine Check, Not Peer Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thehumansarefine.com/articles/anthropic-cryptography-panic-outran-the-paper.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>THE HUMANS ARE FINE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T20:50:53+00:00</news:publication_date>
-      <news:title>The Cryptography Panic Outran the Paper Itself</news:title>
+      <news:publication_date>2026-12-05T15:41:50Z</news:publication_date>
+      <news:title>Transhumanism: Will AI Create the Next Version of Humanity?</news:title>
     </news:news>
   </url>
 </urlset>
