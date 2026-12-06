@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/openai-bylines-2026-12-06.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:20:00Z</news:publication_date>
+      <news:title>The OpenAI Case About What Happened to the Bylines</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/mi6-ai-hotline-2026-12-06.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:05:00Z</news:publication_date>
+      <news:title>Britain's Spy Chief Wants an AI Crisis Hotline With China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/transhumanism-next-version-humanity-2026-11-10.html</loc>
     <news:news>
       <news:publication>

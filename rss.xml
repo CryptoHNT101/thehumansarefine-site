@@ -6,7 +6,24 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 15:41:50 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 17:20:00 GMT</lastBuildDate>
+<item>
+<title>The OpenAI Case About What Happened to the Bylines</title>
+<link>https://www.thehumansarefine.com/articles/openai-bylines-2026-12-06.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-bylines-2026-12-06.html</guid>
+<pubDate>Sun, 06 Dec 2026 17:20:00 GMT</pubDate>
+<category>News</category>
+<description>A federal appeals court revived Raw Story and AlterNet’s lawsuit over stripped copyright information. The ruling says almost nothing about whether OpenAI did anything wrong — and a great deal about what counts as an injury.</description>
+</item>
+
+<item>
+<title>Britain's Spy Chief Wants an AI Crisis Hotline With China</title>
+<link>https://www.thehumansarefine.com/articles/mi6-ai-hotline-2026-12-06.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/mi6-ai-hotline-2026-12-06.html</guid>
+<pubDate>Sun, 06 Dec 2026 17:05:00 GMT</pubDate>
+<category>News</category>
+<description>MI6’s chief used her Doha Forum speech to propose crisis hotlines and incident reporting, and to ask AI developers to open their models to independent testing before release. No government has publicly agreed to either in the sources reviewed.</description>
+</item>
 <item>
 <title>Transhumanism: Will AI Create the Next Version of Humanity?</title>
 <link>https://www.thehumansarefine.com/articles/transhumanism-next-version-humanity-2026-11-10.html</link>
