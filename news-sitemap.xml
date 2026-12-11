@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/tidal-drops-ai-label-2026-12-10.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:22:00-05:00</news:publication_date>
+      <news:title>Tidal Dropped Its AI Label as Its Ban Took Effect</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/pew-ai-chatbot-news-preference-2026-12-10.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:21:00-05:00</news:publication_date>
+      <news:title>More Americans Get News From Chatbots. Only 1% Prefer Them.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/uk-aisi-risk-signoff-frontier-ai-2026-12-10.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:20:00-05:00</news:publication_date>
+      <news:title>The UK Wants Someone to Sign Off Before Risky AI Work Begins</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/openai-bylines-2026-12-06.html</loc>
     <news:news>
       <news:publication>

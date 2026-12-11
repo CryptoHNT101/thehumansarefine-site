@@ -379,3 +379,18 @@
   .article .satire-synopsis-body{font-size:16.5px;line-height:1.48}
   .article .satire-synopsis-label{letter-spacing:.14em}
 }
+
+/* The standard line under an article headline — published date, desk, AI draft
+   credit, independent review state and the Evidence File. Added 11 December 2026.
+   It sits directly under the byline (or under the <h1> where a page has no
+   byline) so every article states the same five things in the same order. */
+.article-byline-meta{
+  margin:14px 0 0;padding:0;color:#9aa7b4;
+  font:400 12.5px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;
+  letter-spacing:.01em;
+}
+.article-byline-meta a{color:var(--green);text-decoration:underline;text-underline-offset:2px}
+.article-byline-meta a:hover{color:var(--ink)}
+.article-byline-meta__sep{margin:0 .5em;opacity:.55}
+.article-byline-meta__desk{color:#cfd8e3}
+@media (max-width:640px){.article-byline-meta{font-size:12px;line-height:1.7}}
