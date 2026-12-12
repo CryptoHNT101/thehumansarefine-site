@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/anthropic-model-7-external-review-2026-12-11.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:20:00-05:00</news:publication_date>
+      <news:title>Anthropic's Model 7 Rating Arrives as an Update to Its Risk Report, Not a Full One</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/whatsapp-rival-ai-access-uk-eu-2026-12-11.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:15:00-05:00</news:publication_date>
+      <news:title>Europe Ordered Meta to Reopen a Door for Rival AI Assistants. Britain Is Still Deciding Whether To.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/tidal-drops-ai-label-2026-12-10.html</loc>
     <news:news>
       <news:publication>
