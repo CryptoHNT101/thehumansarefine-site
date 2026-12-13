@@ -28,3 +28,5 @@
 # filename, so no exception is needed today. If one ever is added, the reason
 # field is mandatory and is committed in the same public repository, i.e. visible
 # to the reader it affects.
+
+articles/transhumanism-next-version-humanity-2026-11-10-evidence.html :: internal script path :: Published evidence file that deliberately discloses a gap in the house quotation gate and must name the verifier to be intelligible. Authorised 2026-12-13.
