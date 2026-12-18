@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/openai-human-oversight-ai-research-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:00:00-05:00</news:publication_date>
+      <news:title>OpenAI Says It Intends to Keep Recursive Self-Improvement Under Human Direction. How Would We Know?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/anthropic-embedded-evaluators-public-evidence.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:00:00-05:00</news:publication_date>
+      <news:title>Anthropic Wants AI Auditors Inside the Lab. How Much Could They Tell the Public?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/early-robot-rights-ai-welfare-organizations.html</loc>
     <news:news>
       <news:publication>

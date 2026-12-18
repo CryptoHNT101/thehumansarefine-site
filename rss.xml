@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:54:33 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+<item>
+<title>OpenAI Says It Intends to Keep Recursive Self-Improvement Under Human Direction. How Would We Know?</title>
+<link>https://www.thehumansarefine.com/articles/openai-human-oversight-ai-research-training.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-human-oversight-ai-research-training.html</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>News</category>
+<description>OpenAI says humans will review AI-proposed methods before large-scale training. Here's what the statements examined here cannot verify.</description>
+</item>
+<item>
+<title>Anthropic Wants AI Auditors Inside the Lab. How Much Could They Tell the Public?</title>
+<link>https://www.thehumansarefine.com/articles/anthropic-embedded-evaluators-public-evidence.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-embedded-evaluators-public-evidence.html</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>News</category>
+<description>Anthropic proposes giving independent evaluators more access. A separate METR report shows what can happen to the supporting evidence before publication.</description>
+</item>
 <item>
 <title>Three Groups, Three Foundations for Robot Rights — and No Claim That Machines Are Conscious</title>
 <link>https://www.thehumansarefine.com/articles/early-robot-rights-ai-welfare-organizations.html</link>
