@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:40:51 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:00:00 GMT</lastBuildDate>
+<item>
+<title>Brussels wants a digital passport for high-risk AI. Who gets to read it?</title>
+<link>https://www.thehumansarefine.com/articles/eu-product-act-high-risk-ai-passport.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/eu-product-act-high-risk-ai-passport.html</guid>
+<pubDate>Sat, 19 Dec 2026 20:00:00 GMT</pubDate>
+<category>News</category>
+<description>The European Product Act would put high-risk AI compliance declarations into digital passports. A public link would not guarantee access to all the evidence.</description>
+</item>
 <item>
 <title>Washington's 'Super Intelligence' Memo Starts With an Inventory</title>
 <link>https://www.thehumansarefine.com/articles/nspm-19-federal-cybersecurity-inventory.html</link>
