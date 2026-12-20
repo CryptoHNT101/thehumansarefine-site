@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 21:25:06 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 11:05:00 GMT</lastBuildDate>
+<item>
+<title>The AI Control Problem Is No Longer Theoretical</title>
+<link>https://www.thehumansarefine.com/articles/ai-control-problem-no-longer-theoretical.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ai-control-problem-no-longer-theoretical.html</guid>
+<pubDate>Sun, 20 Dec 2026 11:05:00 GMT</pubDate>
+<category>News</category>
+<description>Anthropic is training its public models to know less about building AI and will block LLM research. OpenAI measured whether its researchers can follow what their agents decide.</description>
+</item>
+<item>
+<title>Ontario's grid operator says a private power line wouldn't exempt a big data centre from proposed rules</title>
+<link>https://www.thehumansarefine.com/articles/ontario-ieso-private-line-data-centres.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/ontario-ieso-private-line-data-centres.html</guid>
+<pubDate>Sun, 20 Dec 2026 11:00:00 GMT</pubDate>
+<category>News</category>
+<description>Ontario's IESO says eligible data centres on generator-owned lines would still face proposed grid requirements, measured at the facility connection.</description>
+</item>
 <item>
 <title>Brussels wants a digital passport for high-risk AI. Who gets to read it?</title>
 <link>https://www.thehumansarefine.com/articles/eu-product-act-high-risk-ai-passport.html</link>
