@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:10:10 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 11:05:00 GMT</lastBuildDate>
+<item>
+<title>House Democrats propose a way to ask for a human when AI shapes a decision</title>
+<link>https://www.thehumansarefine.com/articles/house-democrats-ai-bill-of-rights-human-decision-maker.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/house-democrats-ai-bill-of-rights-human-decision-maker.html</guid>
+<pubDate>Mon, 21 Dec 2026 11:05:00 GMT</pubDate>
+<category>News</category>
+<description>The House Democratic AI commission's Bill of Rights says Americans should be able to request a human decision-maker when AI shapes a job, housing, credit, education or healthcare decision. It is a framework, not a law.</description>
+</item>
+<item>
+<title>Arm and Anthropic want AI agents on the factory floor. Who gets to say stop?</title>
+<link>https://www.thehumansarefine.com/articles/arm-anthropic-model-hardware-standard-factory-agents.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/arm-anthropic-model-hardware-standard-factory-agents.html</guid>
+<pubDate>Mon, 21 Dec 2026 11:05:00 GMT</pubDate>
+<category>News</category>
+<description>Anthropic and Arm are extending the Model Hardware Standard, in research preview, from lab devices to robots and factory equipment. Equipment owners choose which agents may connect; devices enforce their own safety limits.</description>
+</item>
 <item>
 <title>The AI Control Problem Is No Longer Theoretical</title>
 <link>https://www.thehumansarefine.com/articles/ai-control-problem-no-longer-theoretical.html</link>

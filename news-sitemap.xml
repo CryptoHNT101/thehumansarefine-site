@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/house-democrats-ai-bill-of-rights-human-decision-maker.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:05:00-05:00</news:publication_date>
+      <news:title>House Democrats propose a way to ask for a human when AI shapes a decision</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/arm-anthropic-model-hardware-standard-factory-agents.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:05:00-05:00</news:publication_date>
+      <news:title>Arm and Anthropic want AI agents on the factory floor. Who gets to say stop?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/ai-control-problem-no-longer-theoretical.html</loc>
     <news:news>
       <news:publication>
