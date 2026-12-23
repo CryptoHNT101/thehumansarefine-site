@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:39:30 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:58:06 GMT</lastBuildDate>
+<item>
+<title>Two AI safety reviews landed on the same day. They did not test the same thing.</title>
+<link>https://www.thehumansarefine.com/articles/metr-amazon-ergo-anthropic-review-access.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/metr-amazon-ergo-anthropic-review-access.html</guid>
+<pubDate>Wed, 23 Dec 2026 14:58:06 GMT</pubDate>
+<category>News</category>
+<description>METR reviewed Amazon-supplied evidence on Ergo and examined Anthropic’s internal agent controls directly. The difference matters when a model is called independently reviewed.</description>
+</item>
+<item>
+<title>Congress’s AI chip bill reaches into the cloud</title>
+<link>https://www.thehumansarefine.com/articles/congress-ai-chip-bill-cloud-access-s6088.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/congress-ai-chip-bill-cloud-access-s6088.html</guid>
+<pubDate>Wed, 23 Dec 2026 14:58:06 GMT</pubDate>
+<category>News</category>
+<description>The House passed S. 6088 by 331–0. The enrolled bill would direct Commerce to license certain remote access to advanced chips if enacted.</description>
+</item>
 <item>
 <title>A U.S. bill would count AI data centres’ water and power. It wouldn’t name the site down the road.</title>
 <link>https://www.thehumansarefine.com/articles/us-ai-data-center-water-power-public-reporting-hr11554.html</link>
