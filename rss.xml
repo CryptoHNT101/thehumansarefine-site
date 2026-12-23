@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 14:18:15 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:39:30 GMT</lastBuildDate>
+<item>
+<title>A U.S. bill would count AI data centres’ water and power. It wouldn’t name the site down the road.</title>
+<link>https://www.thehumansarefine.com/articles/us-ai-data-center-water-power-public-reporting-hr11554.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/us-ai-data-center-water-power-public-reporting-hr11554.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:39:30 GMT</pubDate>
+<category>News</category>
+<description>H.R. 11554 would collect AI data centre power and water figures, but would give the public grouped or anonymized results rather than reports for individual sites.</description>
+</item>
+<item>
+<title>Anthropic tested a two-week pause on using a new model to build better AI</title>
+<link>https://www.thehumansarefine.com/articles/anthropic-model-8-waiting-period-pilot.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/anthropic-model-8-waiting-period-pilot.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:39:30 GMT</pubDate>
+<category>News</category>
+<description>Anthropic tested a 14-day pause on selected Model 8 research. Its results measure use, not safety, and show a gap in tracing work into training.</description>
+</item>
 <item>
 <title>House Democrats propose a way to ask for a human when AI shapes a decision</title>
 <link>https://www.thehumansarefine.com/articles/house-democrats-ai-bill-of-rights-human-decision-maker.html</link>

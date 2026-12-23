@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/us-ai-data-center-water-power-public-reporting-hr11554.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T23:39:30-05:00</news:publication_date>
+      <news:title>A U.S. bill would count AI data centres’ water and power. It wouldn’t name the site down the road.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thehumansarefine.com/articles/anthropic-model-8-waiting-period-pilot.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T23:39:30-05:00</news:publication_date>
+      <news:title>Anthropic tested a two-week pause on using a new model to build better AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/house-democrats-ai-bill-of-rights-human-decision-maker.html</loc>
     <news:news>
       <news:publication>
