@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:58:06 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:20:54 GMT</lastBuildDate>
+<item>
+<title>OpenAI logged more experiments. How many changed the next model?</title>
+<link>https://www.thehumansarefine.com/articles/openai-research-acceleration-experiments-human-review.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-research-acceleration-experiments-human-review.html</guid>
+<pubDate>Thu, 24 Dec 2026 18:20:54 GMT</pubDate>
+<category>News</category>
+<description>OpenAI reported 2.83 times its 2025 experiment rate. What the December update shows about research activity, model capability and human review.</description>
+</item>
 <item>
 <title>Two AI safety reviews landed on the same day. They did not test the same thing.</title>
 <link>https://www.thehumansarefine.com/articles/metr-amazon-ergo-anthropic-review-access.html</link>
