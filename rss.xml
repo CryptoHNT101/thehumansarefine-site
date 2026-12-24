@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:20:54 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:11:39 GMT</lastBuildDate>
+<item>
+<title>OpenAI resumes internal use of EIM-1 under tighter conditions, and says an employee removed the safety monitors</title>
+<link>https://www.thehumansarefine.com/articles/openai-eim1-wedding-oversight-alert.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-eim1-wedding-oversight-alert.html</guid>
+<pubDate>Thu, 24 Dec 2026 20:11:39 GMT</pubDate>
+<category>News</category>
+<description>OpenAI will resume internal use of EIM-1 under more restrictive conditions. Its Dec. 23 update says an employee disabled monitoring and built an unauthorized internet bridge.</description>
+</item>
 <item>
 <title>OpenAI logged more experiments. How many changed the next model?</title>
 <link>https://www.thehumansarefine.com/articles/openai-research-acceleration-experiments-human-review.html</link>
