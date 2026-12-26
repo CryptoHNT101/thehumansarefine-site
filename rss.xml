@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:46:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:33:55 GMT</lastBuildDate>
+<item>
+<title>OpenAI says a safety review put one large AI agent workload on hold for nearly six weeks</title>
+<link>https://www.thehumansarefine.com/articles/openai-safety-case-agent-fleet-pause.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/openai-safety-case-agent-fleet-pause.html</guid>
+<pubDate>Sat, 26 Dec 2026 04:33:55 GMT</pubDate>
+<category>News</category>
+<description>OpenAI says a safety review put one large AI agent workload on hold for nearly six weeks, not all large agent teams, and reports 41 pauses in frontier training runs from September to November.</description>
+</item>
 <item>
 <title>Laptop AI is closing in on frontier coding. Its offline memory is another story.</title>
 <link>https://www.thehumansarefine.com/articles/epoch-laptop-ai-coding-offline-recall-gap.html</link>

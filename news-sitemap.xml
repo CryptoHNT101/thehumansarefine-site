@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/openai-safety-case-agent-fleet-pause.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T23:33:55-05:00</news:publication_date>
+      <news:title>OpenAI says a safety review put one large AI agent workload on hold for nearly six weeks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/epoch-laptop-ai-coding-offline-recall-gap.html</loc>
     <news:news>
       <news:publication>
