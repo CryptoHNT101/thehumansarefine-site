@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/epoch-laptop-ai-coding-offline-recall-gap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:46:05-05:00</news:publication_date>
+      <news:title>Laptop AI is closing in on frontier coding. Its offline memory is another story.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/openai-eim1-wedding-oversight-alert.html</loc>
     <news:news>
       <news:publication>
