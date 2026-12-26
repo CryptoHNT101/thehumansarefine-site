@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 04:33:55 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:49:40 GMT</lastBuildDate>
+<item>
+<title>Waterloo AI data-centre plan: 8 MW live, 43 MW planned</title>
+<link>https://www.thehumansarefine.com/articles/waterloo-data-centre-power-capacity.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/waterloo-data-centre-power-capacity.html</guid>
+<pubDate>Sat, 26 Dec 2026 18:49:40 GMT</pubDate>
+<category>News</category>
+<description>A December SEC filing distinguishes live power from reported utility approval and a much larger planned buildout at a former Waterloo data centre.</description>
+</item>
+<item>
+<title>India asks what its AI safety institute should do, not what it may compel</title>
+<link>https://www.thehumansarefine.com/articles/india-ai-safety-institute-consultation.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/india-ai-safety-institute-consultation.html</guid>
+<pubDate>Sat, 26 Dec 2026 18:49:40 GMT</pubDate>
+<category>News</category>
+<description>India's December 24 AI consultation weighs a technical role for the IndiaAI Safety Institute, and says access powers need express legal authority. The paper's comment deadline differs from the portal's.</description>
+</item>
 <item>
 <title>OpenAI says a safety review put one large AI agent workload on hold for nearly six weeks</title>
 <link>https://www.thehumansarefine.com/articles/openai-safety-case-agent-fleet-pause.html</link>
