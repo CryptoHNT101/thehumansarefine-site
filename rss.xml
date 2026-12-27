@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:49:40 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 19:41:02 GMT</lastBuildDate>
+<item>
+<title>England and Wales employment tribunals draw a line: AI can tidy a statement, not write the evidence</title>
+<link>https://www.thehumansarefine.com/articles/england-wales-employment-tribunals-ai-witness-evidence.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/england-wales-employment-tribunals-ai-witness-evidence.html</guid>
+<pubDate>Sun, 27 Dec 2026 19:41:02 GMT</pubDate>
+<category>News</category>
+<description>Presidential guidance in force since December 21 lets a witness use AI to reorder their own words and correct spelling. It asks them to confirm AI did not shape the substance.</description>
+</item>
+<item>
+<title>Colorado’s final AI rules distinguish fixing bad data from reviewing a bad decision</title>
+<link>https://www.thehumansarefine.com/articles/colorado-ai-human-review-corrected-data-rerun.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/colorado-ai-human-review-corrected-data-rerun.html</guid>
+<pubDate>Sun, 27 Dec 2026 19:41:02 GMT</pubDate>
+<category>News</category>
+<description>Colorado's final automated-decision rules, published December 25, let a business rerun a screen on corrected data. A meaningful human review is a different job: a reviewer who can change the outcome.</description>
+</item>
 <item>
 <title>Waterloo AI data-centre plan: 8 MW live, 43 MW planned</title>
 <link>https://www.thehumansarefine.com/articles/waterloo-data-centre-power-capacity.html</link>
