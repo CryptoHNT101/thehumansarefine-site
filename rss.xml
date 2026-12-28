@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:41:02 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:38:32 GMT</lastBuildDate>
+<item>
+<title>Google starts rolling out Gemini safeguards against attempts to break encryption</title>
+<link>https://www.thehumansarefine.com/articles/google-deepmind-gemini-cryptanalysis-safeguards.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/google-deepmind-gemini-cryptanalysis-safeguards.html</guid>
+<pubDate>Mon, 28 Dec 2026 16:38:32 GMT</pubDate>
+<category>News</category>
+<description>Google DeepMind says safeguards are rolling out on Gemini models Carbon and Neon to stop them being used to break widely used cryptography, while defensive security and education remain supported.</description>
+</item>
+<item>
+<title>China's draft AI law goes to lawmakers for its first review</title>
+<link>https://www.thehumansarefine.com/articles/china-ai-law-draft-first-review.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/china-ai-law-draft-first-review.html</guid>
+<pubDate>Mon, 28 Dec 2026 16:38:32 GMT</pubDate>
+<category>News</category>
+<description>China's draft AI law went to lawmakers on December 28 for a first review. The official summary describes six chapters, 81 articles, tiered oversight, special rules for 'key AI' and legal responsibility for safety failures.</description>
+</item>
 <item>
 <title>England and Wales employment tribunals draw a line: AI can tidy a statement, not write the evidence</title>
 <link>https://www.thehumansarefine.com/articles/england-wales-employment-tribunals-ai-witness-evidence.html</link>
