@@ -6,7 +6,23 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:38:32 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 19:39:17 GMT</lastBuildDate>
+<item>
+<title>TeraWulf closes $5.25 billion private notes offering for Anthropic-leased Kentucky data campus</title>
+<link>https://www.thehumansarefine.com/articles/terawulf-anthropic-kentucky-financing-close.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/terawulf-anthropic-kentucky-financing-close.html</guid>
+<pubDate>Tue, 29 Dec 2026 19:39:17 GMT</pubDate>
+<category>News</category>
+<description>TeraWulf's Raylan Finance completed the $5.25 billion private notes offering on December 28 for the Justified Data Campus in Hawesville, Kentucky. The notes are not guaranteed by TeraWulf, and the filings do not say any building is operating.</description>
+</item>
+<item>
+<title>Codex brings iPhone app previews into chat. Distribution is still separate</title>
+<link>https://www.thehumansarefine.com/articles/codex-cloud-iphone-ipad-preview-distribution.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/codex-cloud-iphone-ipad-preview-distribution.html</guid>
+<pubDate>Tue, 29 Dec 2026 19:39:17 GMT</pubDate>
+<category>News</category>
+<description>OpenAI says Codex Cloud can show an interactive iPhone and iPad preview beside the chat for Plus, Pro or Business users with cloud access. It is plan-gated, runs in a browser, and does not install the app or send it to testers.</description>
+</item>
 <item>
 <title>Google starts rolling out Gemini safeguards against attempts to break encryption</title>
 <link>https://www.thehumansarefine.com/articles/google-deepmind-gemini-cryptanalysis-safeguards.html</link>
