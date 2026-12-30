@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/sanders-senate-help-ai-executives-testimony-request.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:02:09-05:00</news:publication_date>
+      <news:title>Sanders tells six AI executives he will invite them to testify at a Senate HELP hearing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/terawulf-anthropic-kentucky-financing-close.html</loc>
     <news:news>
       <news:publication>
