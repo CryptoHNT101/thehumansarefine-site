@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/new-mexico-project-rancho-bond-stay.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:04:21-05:00</news:publication_date>
+      <news:title>New Mexico's Supreme Court stays Project Rancho bond transactions until further order</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/sanders-senate-help-ai-executives-testimony-request.html</loc>
     <news:news>
       <news:publication>
