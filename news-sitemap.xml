@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/epoch-ai-data-centres-china-malaysia-compute.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:45:05-05:00</news:publication_date>
+      <news:title>Epoch AI's 102-site database puts its four Malaysian sites at 2.85 times its seven Chinese sites in estimated H100-equivalent compute per IT watt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/new-mexico-project-rancho-bond-stay.html</loc>
     <news:news>
       <news:publication>

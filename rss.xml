@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 18:04:21 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:45:05 GMT</lastBuildDate>
+<item>
+<title>Epoch AI's 102-site database puts its four Malaysian sites at 2.85 times its seven Chinese sites in estimated H100-equivalent compute per IT watt</title>
+<link>https://www.thehumansarefine.com/articles/epoch-ai-data-centres-china-malaysia-compute.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/epoch-ai-data-centres-china-malaysia-compute.html</guid>
+<pubDate>Fri, 01 Jan 2027 13:45:05 GMT</pubDate>
+<category>News</category>
+<description>Inside Epoch AI's documented sample of 102 AI data centres, four Malaysian sites carry 1,439,059 H100-equivalents on 1,250.7 MW of IT power and seven Chinese sites 584,833 on 1,447.4 MW. The figures are estimates, not national totals.</description>
+</item>
 <item>
 <title>New Mexico's Supreme Court stays Project Rancho bond transactions until further order</title>
 <link>https://www.thehumansarefine.com/articles/new-mexico-project-rancho-bond-stay.html</link>
