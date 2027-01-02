@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 16:57:27 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 17:09:08 GMT</lastBuildDate>
+<item>
+<title>New York's RAISE Act took effect January 1, with 72-hour incident reports and penalties up to $3 million</title>
+<link>https://www.thehumansarefine.com/articles/new-york-raise-act-frontier-ai-developers.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/new-york-raise-act-frontier-ai-developers.html</guid>
+<pubDate>Sat, 02 Jan 2027 17:09:08 GMT</pubDate>
+<category>News</category>
+<description>New York's RAISE Act took effect January 1, 2027 as Article 44-B of the General Business Law. Large frontier developers must publish a safety framework, file disclosures and report critical safety incidents within 72 hours; those reports are exempt from disclosure.</description>
+</item>
 <item>
 <title>Colorado allows AI to help speed insurance approvals, but limits AI-only denials</title>
 <link>https://www.thehumansarefine.com/articles/colorado-healthcare-ai-denials-human-approval.html</link>

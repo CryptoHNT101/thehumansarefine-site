@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thehumansarefine.com/articles/new-york-raise-act-frontier-ai-developers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>THE HUMANS ARE FINE</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:09:08-05:00</news:publication_date>
+      <news:title>New York's RAISE Act took effect January 1, with 72-hour incident reports and penalties up to $3 million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thehumansarefine.com/articles/colorado-healthcare-ai-denials-human-approval.html</loc>
     <news:news>
       <news:publication>
