@@ -6,7 +6,15 @@
 <atom:link href="https://www.thehumansarefine.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Independent AI journalism. Every story carries a public Evidence File.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 13:51:28 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:57:27 GMT</lastBuildDate>
+<item>
+<title>Colorado allows AI to help speed insurance approvals, but limits AI-only denials</title>
+<link>https://www.thehumansarefine.com/articles/colorado-healthcare-ai-denials-human-approval.html</link>
+<guid isPermaLink="true">https://www.thehumansarefine.com/articles/colorado-healthcare-ai-denials-human-approval.html</guid>
+<pubDate>Sat, 02 Jan 2027 16:57:27 GMT</pubDate>
+<category>News</category>
+<description>Colorado's HB26-1139 applies from January 1, 2027. AI can help expedite utilization review, but a carrier's medical-necessity denial cannot rest solely on an AI system's output without human review.</description>
+</item>
 <item>
 <title>Quanome's $302.7 million AI-compute headline is a $100.9 million conditional order and a $201.8 million non-binding letter, not recorded revenue</title>
 <link>https://www.thehumansarefine.com/articles/quanome-xdt-compute-contracts-not-revenue.html</link>
